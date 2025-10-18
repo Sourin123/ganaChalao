@@ -1,0 +1,26 @@
+# Discord Bot Framework
+# py-cord is a modern fork of discord.py with slash command support
+py-cord==2.4.1
+
+# Audio Extraction and Streaming
+# yt-dlp is an actively maintained youtube-dl fork for extracting audio/video
+yt-dlp>=2023.10.13
+
+# Voice Support
+# PyNaCl is required for voice encryption in Discord voice channels
+PyNaCl>=1.5.0
+
+# Environment Variables
+# python-dotenv loads environment variables from .env file
+python-dotenv>=1.0.0
+
+# Optional: Performance improvements
+# Install these for better performance (optional but recommended)
+# aiohttp>=3.9.0  # Already included with py-cord
+# asyncio  # Built into Python 3.7+
+
+# Note: FFmpeg is NOT a Python package
+# You must install FFmpeg separately on your system:
+# - Windows: Download from ffmpeg.org or use 'choco install ffmpeg'
+# - macOS: brew install ffmpeg
+# - Linux: sudo apt install ffmpeg (Ubuntu/Debian)
